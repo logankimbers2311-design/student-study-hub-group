@@ -1,20 +1,20 @@
 # Student Study Hub
 
-**Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Project topic:** Student Study Hub
+**Team members:** Logan Kimbers (`@logankimbers2311-design`) and Mikayla Pevie (`@mpevie`)  
+**Repository URL:** https://github.com/logankimbers2311-design/student-study-hub-group.git
 
 ## Purpose
 This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
 
 ## Pages
-- `index.html` - main overview
-- `about.html` - key information
-- `contact.html` - resources or contact information
-- `style.css` - shared styles
+- `index.html` - main overview and featured study tips
+- `about.html` - learning planning guide and key information
+- `contact.html` - student support and drop-in tutoring contact information
+- `style.css` - shared styles and card layout
 
 ## How to view
-Open `index.html` in a browser. No packages, build, database, or server are required.
+Clone this repository locally and open `index.html` in a browser. No packages, build, database, or server are required.
 
 ## Initial repository setup
 Student A: Create an EMPTY GitHub repository (do not initialize with a README, .gitignore, or license), clone it locally, copy all six starter files into that local clone, commit, push, then invite Student B. Ensure the hidden `.gitignore` file is included. Student B: Clone the same team repository to a separate local computer.
@@ -32,8 +32,8 @@ If your repository or GitHub Project board is private, grant the instructor acce
 - Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** v1.0  
+**Summary:** Completed all pages (`index.html`, `about.html`, `contact.html`) with featured study tips, learning planning guidance, and drop-in tutoring contact details; enhanced card layout in `style.css`; resolved a planned merge conflict; demonstrated `git stash`, `git revert`, and a footer hotfix via peer-reviewed Pull Requests.
 
 ## Sources (if applicable)
-Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+No external text, code, or media sources were used. All content and styling were created directly from the course starter files.
